@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101114"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="CellStrong"><link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png"><title>CellStrong</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand"><span class="mark">C</span><div><b>cellstrong</b><small>15 MIN • BODYWEIGHT</small></div></div><button id="install" class="ghost" hidden>Install</button></header>
+<main>
+<section class="hero"><p class="eyebrow">YOUR DAILY SESSION</p><h1>Show up.<br><em>Get stronger.</em></h1><p class="muted">A simple guided workout. No equipment. Just a little space.</p></section>
+<section class="panel session">
+ <div class="session-top"><span id="phase" class="pill">READY WHEN YOU ARE</span><span class="muted" id="round">ROUND —</span></div>
+ <div class="timer" id="timer">15:00</div><div class="progress"><i id="bar"></i></div>
+ <div class="exercise"><div class="exercise-num" id="number">01</div><div><h2 id="exercise">Warm-up</h2><p id="instruction">Start with an easy warm-up to get moving.</p></div></div>
+ <div class="controls"><button id="start" class="primary">Start workout <span>→</span></button><button id="pause" class="secondary" disabled>Pause</button><button id="next" class="secondary" disabled>Skip</button></div>
+ <p class="hint" id="hint">Move at a comfortable pace. Stop if anything hurts or you feel unwell.</p>
+</section>
+<section class="section-head"><div><p class="eyebrow">TODAY'S PLAN</p><h2>15 minutes, guided.</h2></div><span class="muted">2 rounds</span></section>
+<div id="plan" class="plan"></div>
+<section class="panel camera">
+ <div class="section-head"><div><p class="eyebrow">OPTIONAL EXPERIMENT</p><h2>Camera rep counter</h2></div><span class="pill">BETA</span></div>
+ <p class="muted">Uses your camera to estimate push-up movement. Keep your whole upper body in frame. Counting may be inaccurate; use the timer and your own form as the guide.</p>
+ <video id="video" playsinline muted></video><canvas id="overlay"></canvas>
+ <div class="camera-controls"><button id="camera" class="secondary">Enable camera</button><button id="camstop" class="ghost" disabled>Turn off</button></div>
+ <div class="rep-readout"><strong id="reps">0</strong><span>estimated reps</span></div>
+ <p class="hint" id="camstatus">Camera is off. Video is processed on this device; nothing is uploaded by this demo.</p>
+</section>
+<section class="panel health">
+ <p class="eyebrow">APPLE HEALTH</p><h2>Health connection</h2>
+ <p class="muted">This installable website cannot read or write Apple Health data. That requires a native iPhone app using Apple HealthKit and Apple's permissions. This version can still work as your workout timer without Health access.</p>
+ <div class="health-note">Apple Health integration: not available in this web version.</div>
+</section>
+<footer><span>CELLS​TRONG</span><span>TRAIN SMART • RECOVER WELL</span></footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/pose/pose.js"></script><script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script><script src="app.js"></script>
+</body></html>
